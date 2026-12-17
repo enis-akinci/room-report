@@ -1,0 +1,5 @@
+id,room,start,end,status
+1,Atlas,09:00,10:30,confirmed
+2,Orion,09:15,10:15,confirmed
+3,Atlas,10:30,11:00,confirmed
+4,Orion,12:00,14:00,cancelled
